@@ -1,24 +1,17 @@
 {
   "model": "claude-haiku-5-5",
-  "bullets": [
-    {
-      "bullet": "ECB official Boris Vuj\u010di\u0107 gave a speech titled 'Resilience in an age of shocks: lessons from central and eastern Europe'; the headline gives no policy signal or market figures.",
-      "sources": [
-        1
-      ]
-    }
-  ],
-  "prompt": "You are preparing a pre-open market brief for a trading desk.\nUsing ONLY the headlines below, write 0 to 5 bullets on what matters for today's open.\nDo not add facts, numbers or context that are not in the headlines.\nEach bullet must cite the ids of the headlines it is based on.\n\nOnly use headlines that report market news: central banks, economic data, company\nresults or deals, government policy, geopolitics, or moves in markets themselves.\nIgnore personal finance, retirement advice, lifestyle and general explainers.\nIf nothing is market-relevant, respond with []. Never pad to reach a number of bullets.\n\nState only what the headlines say. Do not speculate about impact: no phrasing such as\n\"may be relevant\" or \"could affect\" unless the headline itself says it.\n\nRespond with JSON only, in this form:\n[{\"bullet\": \"...\", \"sources\": [1, 4]}]\n\nHeadlines:\n[1] (ECB) Boris Vuj\u010di\u0107: Resilience in an age of shocks: lessons from central and eastern Europe - \n",
-  "raw_response": "```json\n[{\"bullet\": \"ECB official Boris Vuj\u010di\u0107 gave a speech titled 'Resilience in an age of shocks: lessons from central and eastern Europe'; the headline gives no policy signal or market figures.\", \"sources\": [1]}]\n```",
+  "bullets": [],
+  "prompt": "You are preparing a pre-open market brief for a trading desk.\nUsing ONLY the headlines below, write 0 to 5 bullets on what matters for today's open.\nDo not add facts, numbers or context that are not in the headlines.\nEach bullet must cite the ids of the headlines it is based on.\n\nOnly use headlines that report market news: central banks, economic data, company\nresults or deals, government policy, geopolitics, or moves in markets themselves.\nIgnore personal finance, retirement advice, lifestyle and general explainers.\nIf nothing is market-relevant, respond with []. Never pad to reach a number of bullets.\n\nState only what the headlines say. Do not speculate about impact: no phrasing such as\n\"may be relevant\" or \"could affect\" unless the headline itself says it.\n\nRespond with JSON only, in this form:\n[{\"bullet\": \"...\", \"sources\": [1, 4]}]\n\nHeadlines:\n[1] (ECB) Card payments edge past cash in shops; euro area consumers want both - \n",
+  "raw_response": "[]",
   "error": null,
-  "run_at": "2026-11-24T11:05:35+00:00",
+  "run_at": "2026-11-25T11:05:31+00:00",
   "headlines": [
     {
       "source": "ECB",
-      "title": "Boris Vuj\u010di\u0107: Resilience in an age of shocks: lessons from central and eastern Europe",
+      "title": "Card payments edge past cash in shops; euro area consumers want both",
       "summary": "",
-      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261124~17928e5456.en.html",
-      "published": "2026-11-24T11:00:00+00:00",
+      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125~26d1ade228.en.html",
+      "published": "2026-11-25T10:00:00+00:00",
       "id": 1
     }
   ]
