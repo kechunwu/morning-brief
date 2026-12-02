@@ -1,17 +1,24 @@
 {
   "model": "claude-haiku-5-5",
-  "bullets": [],
-  "prompt": "You are preparing a pre-open market brief for a trading desk.\nUsing ONLY the headlines below, write 0 to 5 bullets on what matters for today's open.\nDo not add facts, numbers or context that are not in the headlines.\nEach bullet must cite the ids of the headlines it is based on.\n\nOnly use headlines that report market news: central banks, economic data, company\nresults or deals, government policy, geopolitics, or moves in markets themselves.\nIgnore personal finance, retirement advice, lifestyle and general explainers.\nIf nothing is market-relevant, respond with []. Never pad to reach a number of bullets.\n\nState only what the headlines say. Do not speculate about impact: no phrasing such as\n\"may be relevant\" or \"could affect\" unless the headline itself says it.\n\nRespond with JSON only, in this form:\n[{\"bullet\": \"...\", \"sources\": [1, 4]}]\n\nHeadlines:\n[1] (ECB) Piero Cipollone: Interview with The Banker - \n",
-  "raw_response": "[]",
+  "bullets": [
+    {
+      "bullet": "The Federal Reserve Board finalized a rule allowing U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow Service, the Federal Reserve's instant payments infrastructure.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "prompt": "You are preparing a pre-open market brief for a trading desk.\nUsing ONLY the headlines below, write 0 to 5 bullets on what matters for today's open.\nDo not add facts, numbers or context that are not in the headlines.\nEach bullet must cite the ids of the headlines it is based on.\n\nOnly use headlines that report market news: central banks, economic data, company\nresults or deals, government policy, geopolitics, or moves in markets themselves.\nIgnore personal finance, retirement advice, lifestyle and general explainers.\nIf nothing is market-relevant, respond with []. Never pad to reach a number of bullets.\n\nState only what the headlines say. Do not speculate about impact: no phrasing such as\n\"may be relevant\" or \"could affect\" unless the headline itself says it.\n\nRespond with JSON only, in this form:\n[{\"bullet\": \"...\", \"sources\": [1, 4]}]\n\nHeadlines:\n[1] (Federal Reserve) Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow\u00ae Service, the Federal Reserve\u2019s instant payments infrastructure - Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow&reg; Service, the Federal Reserve\u2019s instant payments infras\n",
+  "raw_response": "[{\"bullet\": \"The Federal Reserve Board finalized a rule allowing U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow Service, the Federal Reserve's instant payments infrastructure.\", \"sources\": [1]}]",
   "error": null,
-  "run_at": "2026-12-01T11:05:34+00:00",
+  "run_at": "2026-12-02T07:57:25+00:00",
   "headlines": [
     {
-      "source": "ECB",
-      "title": "Piero Cipollone: Interview with The Banker",
-      "summary": "",
-      "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
-      "published": "2026-12-01T08:00:00+00:00",
+      "source": "Federal Reserve",
+      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow\u00ae Service, the Federal Reserve\u2019s instant payments infrastructure",
+      "summary": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow&reg; Service, the Federal Reserve\u2019s instant payments infrastructure",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+      "published": "2026-12-01T21:00:00+00:00",
       "id": 1
     }
   ]
