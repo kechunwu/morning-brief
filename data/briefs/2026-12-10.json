@@ -1,0 +1,1083 @@
+{
+ "version": 1,
+ "date": "2026-12-10",
+ "run_at": "2026-12-10T11:05:36+00:00",
+ "last_fetch": "2026-12-10T11:05:49+00:00",
+ "as_of": "Thu Dec 10, 6:05 AM ET, pre-open",
+ "status": "WARN",
+ "banner": "1 data warning. Numbers flagged below may be stale or unusual.",
+ "problems": [
+  {
+   "status": "WARN",
+   "check": "sanity",
+   "ticker": "ZW=F",
+   "detail": "latest move is 5.3 robust std devs"
+  }
+ ],
+ "coverage": {
+  "checks": 129,
+  "instruments": 21,
+  "cross_checked": 8,
+  "coarse": 2,
+  "single_source": 13
+ },
+ "headline": "Most unusual move: **Wheat +6.30%**, 5.3σ against its own recent volatility. That's past the 4σ WARN line: unusual, worth checking against the news.",
+ "tiles": [
+  "ES=F",
+  "^TNX",
+  "DX-Y.NYB",
+  "CL=F",
+  "GC=F",
+  "^VIX"
+ ],
+ "groups": [
+  {
+   "name": "Equities",
+   "rows": [
+    {
+     "ticker": "ES=F",
+     "name": "S&P 500 futures",
+     "last": "7219.50",
+     "change": "-0.62%",
+     "tint": "down",
+     "flag": "",
+     "cross_check": "single source",
+     "trend": [
+      7583.0,
+      7439.0,
+      7359.0,
+      7340.5,
+      7197.25,
+      6935.0,
+      7254.5,
+      7217.5,
+      7195.75,
+      7218.25,
+      7308.25,
+      7351.0,
+      7415.25,
+      7414.75,
+      7415.5,
+      7305.0,
+      7231.25,
+      7261.5,
+      7264.25,
+      7219.5
+     ],
+     "from_to": "Wed 12-09 → Thu 12-10",
+     "basis": "live",
+     "source": "Yahoo"
+    },
+    {
+     "ticker": "NQ=F",
+     "name": "Nasdaq 100 futures",
+     "last": "26633.50",
+     "change": "-0.93%",
+     "tint": "down",
+     "flag": "",
+     "cross_check": "single source",
+     "trend": [
+      28034.75,
+      27284.25,
+      27075.5,
+      27186.75,
+      26600.25,
+      25126.5,
+      26808.0,
+      26275.75,
+      26100.25,
+      26144.25,
+      26765.0,
+      27100.5,
+      27563.25,
+      27415.0,
+      27656.5,
+      26937.75,
+      26490.75,
+      26713.0,
+      26884.25,
+      26633.5
+     ],
+     "from_to": "Wed 12-09 → Thu 12-10",
+     "basis": "live",
+     "source": "Yahoo"
+    },
+    {
+     "ticker": "RTY=F",
+     "name": "Russell 2000 futures",
+     "last": "2718.80",
+     "change": "-0.73%",
+     "tint": "down",
+     "flag": "",
+     "cross_check": "single source",
+     "trend": [
+      2797.5,
+      2751.399902,
+      2711.199951,
+      2722.0,
+      2663.300049,
+      2587.399902,
+      2674.100098,
+      2689.300049,
+      2706.100098,
+      2711.800049,
+      2754.399902,
+      2753.399902,
+      2771.100098,
+      2785.5,
+      2782.600098,
+      2773.5,
+      2729.100098,
+      2719.300049,
+      2738.800049,
+      2718.800049
+     ],
+     "from_to": "Wed 12-09 → Thu 12-10",
+     "basis": "live",
+     "source": "Yahoo"
+    },
+    {
+     "ticker": "^STOXX50E",
+     "name": "Euro Stoxx 50",
+     "last": "6172.06",
+     "change": "-0.62%",
+     "tint": "down",
+     "flag": "",
+     "cross_check": "single source",
+     "trend": [
+      6386.859863,
+      6348.350098,
+      6212.109863,
+      6154.390137,
+      6113.859863,
+      5941.950195,
+      6074.470215,
+      6003.759766,
+      5894.459961,
+      6014.740234,
+      6089.200195,
+      6092.089844,
+      6137.359863,
+      6210.589844,
+      6221.009766,
+      6201.540039,
+      6188.390137,
+      6173.870117,
+      6210.299805,
+      6172.060059
+     ],
+     "from_to": "Wed 12-09 → Thu 12-10",
+     "basis": "live",
+     "source": "Yahoo"
+    },
+    {
+     "ticker": "^N225",
+     "name": "Nikkei 225",
+     "last": "59814.04",
+     "change": "+0.77%",
+     "tint": "up",
+     "flag": "",
+     "cross_check": "single source",
+     "trend": [
+      60819.359375,
+      61142.351562,
+      59662.019531,
+      58860.429688,
+      59024.28125,
+      59444.210938,
+      56436.648438,
+      58644.628906,
+      57011.621094,
+      57499.160156,
+      58711.109375,
+      60070.75,
+      60355.851562,
+      60632.730469,
+      61609.898438,
+      59944.730469,
+      59623.359375,
+      60012.328125,
+      59354.988281,
+      59814.039062
+     ],
+     "from_to": "Wed 12-09 → Thu 12-10",
+     "basis": "last session",
+     "source": "Yahoo"
+    },
+    {
+     "ticker": "^HSI",
+     "name": "Hang Seng",
+     "last": "22424.43",
+     "change": "-0.08%",
+     "tint": "down",
+     "flag": "",
+     "cross_check": "single source",
+     "trend": [
+      23637.599609,
+      23753.839844,
+      23508.169922,
+      23294.75,
+      22841.619141,
+      22410.800781,
+      22383.740234,
+      22219.650391,
+      21966.009766,
+      22226.880859,
+      22694.769531,
+      22902.429688,
+      22800.890625,
+      22663.349609,
+      22536.619141,
+      22272.519531,
+      22351.859375,
+      22552.779297,
+      22443.289062,
+      22424.429688
+     ],
+     "from_to": "Wed 12-09 → Thu 12-10",
+     "basis": "last session",
+     "source": "Yahoo"
+    },
+    {
+     "ticker": "^VIX",
+     "name": "VIX",
+     "last": "21.50",
+     "change": "+3.71%",
+     "tint": "up",
+     "flag": "",
+     "cross_check": "✓ FRED 21.83 (Tue 12-08)",
+     "trend": [
+      19.299999,
+      22.91,
+      25.459999,
+      24.559999,
+      28.440001,
+      35.889999,
+      26.620001,
+      26.360001,
+      28.290001,
+      26.799999,
+      23.809999,
+      21.959999,
+      19.26,
+      18.379999,
+      18.459999,
+      21.67,
+      23.26,
+      21.83,
+      20.73,
+      21.5
+     ],
+     "from_to": "Wed 12-09 → Thu 12-10",
+     "basis": "live",
+     "source": "Yahoo"
+    }
+   ]
+  },
+  {
+   "name": "Rates",
+   "rows": [
+    {
+     "ticker": "^IRX",
+     "name": "US 3M T-bill rate",
+     "last": "4.243",
+     "change": "-0.4 bp",
+     "tint": "down",
+     "flag": "",
+     "cross_check": "✓ FRED 4.260 (Tue 12-08)",
+     "trend": [
+      4.115,
+      4.128,
+      4.122,
+      4.125,
+      4.138,
+      4.145,
+      4.147,
+      4.122,
+      4.147,
+      4.168,
+      4.155,
+      4.153,
+      4.147,
+      4.207,
+      4.215,
+      4.213,
+      4.218,
+      4.232,
+      4.247,
+      4.243
+     ],
+     "from_to": "Tue 12-08 → Wed 12-09",
+     "basis": "prior US session",
+     "source": "Yahoo"
+    },
+    {
+     "ticker": "^FVX",
+     "name": "US 5Y yield",
+     "last": "4.778",
+     "change": "-7.0 bp",
+     "tint": "down",
+     "flag": "",
+     "cross_check": "✓ FRED 4.850 (Tue 12-08)",
+     "trend": [
+      4.827,
+      4.945,
+      4.981,
+      4.935,
+      4.9,
+      4.884,
+      4.866,
+      4.701,
+      4.728,
+      4.712,
+      4.66,
+      4.746,
+      4.756,
+      4.887,
+      4.919,
+      4.923,
+      4.859,
+      4.837,
+      4.848,
+      4.778
+     ],
+     "from_to": "Tue 12-08 → Wed 12-09",
+     "basis": "prior US session",
+     "source": "Yahoo"
+    },
+    {
+     "ticker": "^TNX",
+     "name": "US 10Y yield",
+     "last": "4.937",
+     "change": "-6.7 bp",
+     "tint": "down",
+     "flag": "",
+     "cross_check": "✓ FRED 5.010 (Tue 12-08)",
+     "trend": [
+      4.998,
+      5.103,
+      5.154,
+      5.121,
+      5.103,
+      5.066,
+      5.052,
+      4.912,
+      4.918,
+      4.904,
+      4.848,
+      4.936,
+      4.923,
+      5.054,
+      5.076,
+      5.076,
+      5.022,
+      5.004,
+      5.004,
+      4.937
+     ],
+     "from_to": "Tue 12-08 → Wed 12-09",
+     "basis": "prior US session",
+     "source": "Yahoo"
+    }
+   ]
+  },
+  {
+   "name": "FX",
+   "rows": [
+    {
+     "ticker": "DX-Y.NYB",
+     "name": "Dollar index",
+     "last": "104.7780",
+     "change": "+0.12%",
+     "tint": "up",
+     "flag": "",
+     "cross_check": "single source",
+     "trend": [
+      103.410004,
+      103.550003,
+      103.489998,
+      103.860001,
+      103.900002,
+      103.809998,
+      104.32,
+      103.809998,
+      103.669998,
+      103.718002,
+      104.010002,
+      104.389999,
+      104.720001,
+      104.839996,
+      105.040001,
+      104.900002,
+      104.639999,
+      104.739998,
+      104.650002,
+      104.778
+     ],
+     "from_to": "Wed 12-09 → Thu 12-10",
+     "basis": "live",
+     "source": "Yahoo"
+    },
+    {
+     "ticker": "EURUSD=X",
+     "name": "EUR/USD",
+     "last": "1.0875",
+     "change": "+0.09%",
+     "tint": "up",
+     "flag": "",
+     "cross_check": "✓ ECB 1.0880 (Wed 12-09)",
+     "trend": [
+      1.105021,
+      1.102487,
+      1.09982,
+      1.099288,
+      1.097201,
+      1.096972,
+      1.097153,
+      1.09081,
+      1.096227,
+      1.097008,
+      1.097213,
+      1.093326,
+      1.088293,
+      1.085847,
+      1.08441,
+      1.081315,
+      1.082157,
+      1.087146,
+      1.086602,
+      1.087548
+     ],
+     "from_to": "Wed 12-09 → Thu 12-10",
+     "basis": "live",
+     "source": "Yahoo"
+    },
+    {
+     "ticker": "USDJPY=X",
+     "name": "USD/JPY",
+     "last": "161.1470",
+     "change": "+0.26%",
+     "tint": "up",
+     "flag": "",
+     "cross_check": "≈ FRED 160.5500 (Fri 12-04), coarse",
+     "trend": [
+      159.875,
+      159.779999,
+      159.522995,
+      159.503998,
+      159.380997,
+      159.707001,
+      158.931,
+      159.009003,
+      159.261993,
+      159.214996,
+      159.281006,
+      159.561005,
+      159.610992,
+      160.710007,
+      160.578003,
+      160.934998,
+      160.740005,
+      160.332001,
+      160.733994,
+      161.147003
+     ],
+     "from_to": "Wed 12-09 → Thu 12-10",
+     "basis": "live",
+     "source": "Yahoo"
+    },
+    {
+     "ticker": "GBPUSD=X",
+     "name": "GBP/USD",
+     "last": "1.3034",
+     "change": "+0.13%",
+     "tint": "up",
+     "flag": "",
+     "cross_check": "✓ FRED 1.3006 (Fri 12-04)",
+     "trend": [
+      1.323136,
+      1.32165,
+      1.318461,
+      1.320498,
+      1.314665,
+      1.308644,
+      1.309466,
+      1.303475,
+      1.311183,
+      1.311303,
+      1.310736,
+      1.30965,
+      1.304121,
+      1.301524,
+      1.301727,
+      1.29658,
+      1.298516,
+      1.299832,
+      1.301643,
+      1.30339
+     ],
+     "from_to": "Wed 12-09 → Thu 12-10",
+     "basis": "live",
+     "source": "Yahoo"
+    }
+   ]
+  },
+  {
+   "name": "Commodities",
+   "rows": [
+    {
+     "ticker": "CL=F",
+     "name": "WTI crude",
+     "last": "82.21",
+     "change": "+0.24%",
+     "tint": "up",
+     "flag": "",
+     "cross_check": "≈ FRED 84.21 (Tue 12-08), coarse",
+     "trend": [
+      88.559998,
+      85.720001,
+      86.010002,
+      83.260002,
+      83.209999,
+      83.980003,
+      80.169998,
+      82.050003,
+      83.68,
+      84.459999,
+      83.080002,
+      82.400002,
+      86.410004,
+      86.989998,
+      84.360001,
+      83.150002,
+      81.589996,
+      82.290001,
+      82.010002,
+      82.209999
+     ],
+     "from_to": "Wed 12-09 → Thu 12-10",
+     "basis": "live",
+     "source": "Yahoo"
+    },
+    {
+     "ticker": "NG=F",
+     "name": "Natural gas",
+     "last": "3.64",
+     "change": "-0.25%",
+     "tint": "down",
+     "flag": "",
+     "cross_check": "single source",
+     "trend": [
+      3.23,
+      3.122,
+      3.208,
+      3.372,
+      3.268,
+      3.411,
+      3.184,
+      3.323,
+      3.269,
+      3.623,
+      3.491,
+      3.383,
+      3.485,
+      3.552,
+      3.659,
+      3.584,
+      3.477,
+      3.607,
+      3.648,
+      3.639
+     ],
+     "from_to": "Wed 12-09 → Thu 12-10",
+     "basis": "live",
+     "source": "Yahoo"
+    },
+    {
+     "ticker": "GC=F",
+     "name": "Gold",
+     "last": "3803.20",
+     "change": "+0.04%",
+     "tint": "up",
+     "flag": "",
+     "cross_check": "single source",
+     "trend": [
+      3886.300049,
+      3853.0,
+      3864.199951,
+      3741.899902,
+      3685.5,
+      3515.399902,
+      3651.399902,
+      3561.899902,
+      3535.800049,
+      3586.5,
+      3639.600098,
+      3665.800049,
+      3627.699951,
+      3679.5,
+      3770.899902,
+      3783.300049,
+      3784.800049,
+      3797.100098,
+      3801.800049,
+      3803.199951
+     ],
+     "from_to": "Wed 12-09 → Thu 12-10",
+     "basis": "live",
+     "source": "Yahoo"
+    },
+    {
+     "ticker": "HG=F",
+     "name": "Copper",
+     "last": "5.64",
+     "change": "+1.12%",
+     "tint": "up",
+     "flag": "",
+     "cross_check": "single source",
+     "trend": [
+      6.0795,
+      5.9975,
+      5.976,
+      5.6595,
+      5.625,
+      5.477,
+      5.627,
+      5.3625,
+      5.3325,
+      5.4525,
+      5.517,
+      5.462,
+      5.504,
+      5.589,
+      5.618,
+      5.578,
+      5.469,
+      5.5025,
+      5.5785,
+      5.641
+     ],
+     "from_to": "Wed 12-09 → Thu 12-10",
+     "basis": "live",
+     "source": "Yahoo"
+    },
+    {
+     "ticker": "ZC=F",
+     "name": "Corn",
+     "last": "452.75",
+     "change": "+3.07%",
+     "tint": "up",
+     "flag": "",
+     "cross_check": "single source",
+     "trend": [
+      442.5,
+      445.5,
+      448.75,
+      446.75,
+      435.5,
+      439.0,
+      434.5,
+      434.25,
+      434.0,
+      439.75,
+      446.75,
+      440.5,
+      446.0,
+      449.0,
+      450.0,
+      444.5,
+      443.25,
+      437.0,
+      439.25,
+      452.75
+     ],
+     "from_to": "Wed 12-09 → Thu 12-10",
+     "basis": "live",
+     "source": "Yahoo"
+    },
+    {
+     "ticker": "ZW=F",
+     "name": "Wheat",
+     "last": "573.50",
+     "change": "+6.30%",
+     "tint": "up",
+     "flag": "⚠️",
+     "cross_check": "single source",
+     "trend": [
+      584.25,
+      593.25,
+      587.0,
+      595.25,
+      570.0,
+      578.25,
+      574.25,
+      577.0,
+      569.75,
+      565.5,
+      566.5,
+      560.5,
+      564.5,
+      564.5,
+      561.5,
+      557.5,
+      552.75,
+      553.25,
+      539.5,
+      573.5
+     ],
+     "from_to": "Wed 12-09 → Thu 12-10",
+     "basis": "live",
+     "source": "Yahoo"
+    },
+    {
+     "ticker": "ZS=F",
+     "name": "Soybeans",
+     "last": "1271.25",
+     "change": "+0.14%",
+     "tint": "up",
+     "flag": "",
+     "cross_check": "single source",
+     "trend": [
+      1227.0,
+      1243.0,
+      1229.0,
+      1225.5,
+      1216.75,
+      1207.5,
+      1220.75,
+      1228.75,
+      1234.0,
+      1244.0,
+      1266.25,
+      1261.0,
+      1271.0,
+      1273.25,
+      1262.0,
+      1258.0,
+      1254.75,
+      1264.5,
+      1269.5,
+      1271.25
+     ],
+     "from_to": "Wed 12-09 → Thu 12-10",
+     "basis": "live",
+     "source": "Yahoo"
+    }
+   ]
+  }
+ ],
+ "ranking": [
+  {
+   "name": "Wheat",
+   "change": "+6.30%",
+   "z": 5.318
+  },
+  {
+   "name": "Corn",
+   "change": "+3.07%",
+   "z": 3.02
+  },
+  {
+   "name": "US 5Y yield",
+   "change": "−7.0 bp",
+   "z": 1.628
+  },
+  {
+   "name": "US 10Y yield",
+   "change": "−6.7 bp",
+   "z": 1.369
+  },
+  {
+   "name": "USD/JPY",
+   "change": "+0.26%",
+   "z": 1.097
+  },
+  {
+   "name": "Russell 2000 futures",
+   "change": "−0.73%",
+   "z": 0.928
+  },
+  {
+   "name": "S&P 500 futures",
+   "change": "−0.62%",
+   "z": 0.776
+  },
+  {
+   "name": "Copper",
+   "change": "+1.12%",
+   "z": 0.709
+  },
+  {
+   "name": "Nasdaq 100 futures",
+   "change": "−0.93%",
+   "z": 0.676
+  },
+  {
+   "name": "Euro Stoxx 50",
+   "change": "−0.62%",
+   "z": 0.604
+  },
+  {
+   "name": "VIX",
+   "change": "+3.71%",
+   "z": 0.524
+  },
+  {
+   "name": "Nikkei 225",
+   "change": "+0.77%",
+   "z": 0.471
+  },
+  {
+   "name": "GBP/USD",
+   "change": "+0.13%",
+   "z": 0.399
+  },
+  {
+   "name": "Dollar index",
+   "change": "+0.12%",
+   "z": 0.384
+  },
+  {
+   "name": "EUR/USD",
+   "change": "+0.09%",
+   "z": 0.339
+  },
+  {
+   "name": "US 3M T-bill rate",
+   "change": "−0.4 bp",
+   "z": 0.284
+  },
+  {
+   "name": "Soybeans",
+   "change": "+0.14%",
+   "z": 0.191
+  },
+  {
+   "name": "WTI crude",
+   "change": "+0.24%",
+   "z": 0.095
+  },
+  {
+   "name": "Hang Seng",
+   "change": "−0.08%",
+   "z": 0.074
+  },
+  {
+   "name": "Natural gas",
+   "change": "−0.25%",
+   "z": 0.065
+  },
+  {
+   "name": "Gold",
+   "change": "+0.04%",
+   "z": 0.031
+  }
+ ],
+ "thresholds": {
+  "warn": 4.0,
+  "fail": 10.0
+ },
+ "too_short": [],
+ "schedule": {
+  "state": "events",
+  "today": [
+   {
+    "event": "Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
+    "time": "8:30 AM ET",
+    "sort": "08:30",
+    "sources": [
+     [
+      "BEA",
+      "https://www.bea.gov/news/schedule"
+     ]
+    ]
+   },
+   {
+    "event": "Quarterly Services Survey, Third Quarter 2026",
+    "time": "10:00 AM ET",
+    "sort": "10:00",
+    "sources": [
+     [
+      "Census",
+      "https://www.census.gov/economic-indicators/calendar-listview.html"
+     ]
+    ]
+   },
+   {
+    "event": "4-Week Bill auction",
+    "time": "11:30 AM ET",
+    "sort": "11:30",
+    "sources": [
+     [
+      "Treasury",
+      "https://www.treasurydirect.gov/auctions/upcoming/"
+     ]
+    ]
+   },
+   {
+    "event": "8-Week Bill auction",
+    "time": "11:30 AM ET",
+    "sort": "11:30",
+    "sources": [
+     [
+      "Treasury",
+      "https://www.treasurydirect.gov/auctions/upcoming/"
+     ]
+    ]
+   },
+   {
+    "event": "29-Year 11-Month Bond auction",
+    "time": "1:00 PM ET",
+    "sort": "13:00",
+    "sources": [
+     [
+      "Treasury",
+      "https://www.treasurydirect.gov/auctions/upcoming/"
+     ]
+    ]
+   }
+  ],
+  "upcoming": {
+   "2026-12-11": [
+    {
+     "event": "Business Formation Statistics, November 2026",
+     "time": "10:00 AM ET",
+     "sort": "10:00",
+     "sources": [
+      [
+       "Census",
+       "https://www.census.gov/economic-indicators/calendar-listview.html"
+      ]
+     ]
+    }
+   ],
+   "2026-12-14": [
+    {
+     "event": "13-Week Bill auction",
+     "time": "time not published",
+     "sort": "99:99",
+     "sources": [
+      [
+       "Treasury",
+       "https://www.treasurydirect.gov/auctions/upcoming/"
+      ]
+     ]
+    },
+    {
+     "event": "26-Week Bill auction",
+     "time": "time not published",
+     "sort": "99:99",
+     "sources": [
+      [
+       "Treasury",
+       "https://www.treasurydirect.gov/auctions/upcoming/"
+      ]
+     ]
+    }
+   ],
+   "2026-12-15": [
+    {
+     "event": "6-Week Bill auction",
+     "time": "time not published",
+     "sort": "99:99",
+     "sources": [
+      [
+       "Treasury",
+       "https://www.treasurydirect.gov/auctions/upcoming/"
+      ]
+     ]
+    }
+   ],
+   "2026-12-16": [
+    {
+     "event": "Advance Monthly Sales for Retail and Food Services, November 2026",
+     "time": "8:30 AM ET",
+     "sort": "08:30",
+     "sources": [
+      [
+       "Census",
+       "https://www.census.gov/economic-indicators/calendar-listview.html"
+      ]
+     ]
+    },
+    {
+     "event": "Manufacturing and Trade: Inventories and Sales, October 2026",
+     "time": "10:00 AM ET",
+     "sort": "10:00",
+     "sources": [
+      [
+       "Census",
+       "https://www.census.gov/economic-indicators/calendar-listview.html"
+      ]
+     ]
+    },
+    {
+     "event": "Governing Council of the ECB: monetary policy meeting in Frankfurt (Day 1)",
+     "time": "time not published",
+     "sort": "99:99",
+     "sources": [
+      [
+       "ECB",
+       "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+      ]
+     ]
+    }
+   ],
+   "2026-12-17": [
+    {
+     "event": "New Residential Construction (Building Permits, Housing Starts, and Housing Completions), November 2026",
+     "time": "8:30 AM ET",
+     "sort": "08:30",
+     "sources": [
+      [
+       "Census",
+       "https://www.census.gov/economic-indicators/calendar-listview.html"
+      ]
+     ]
+    },
+    {
+     "event": "Governing Council of the ECB: monetary policy meeting in Frankfurt (Day 2), followed by press conference",
+     "time": "time not published",
+     "sort": "99:99",
+     "sources": [
+      [
+       "ECB",
+       "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+      ]
+     ]
+    }
+   ]
+  },
+  "failed": [],
+  "covered": [
+   "BEA",
+   "Census",
+   "FOMC",
+   "ECB",
+   "Treasury"
+  ]
+ },
+ "news": {
+  "model": "claude-haiku-5-5",
+  "bullets": [
+   {
+    "bullet": "ECB official Frank Elderson gave an interview to Milano Finanza; the headline does not give its content.",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "headlines": [
+   {
+    "source": "ECB",
+    "title": "Frank Elderson: Interview with Milano Finanza",
+    "summary": "",
+    "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
+    "published": "2026-12-10T07:00:00+00:00",
+    "id": 1
+   }
+  ],
+  "error": null
+ },
+ "note": "Morning Brief, data as of Thu Dec 10, 6:05 AM ET, pre-open\nData checks: 1 data warning. Numbers flagged below may be stale or unusual. (129 checks; 8 of 21 instruments cross-checked)\nFlagged, don't rely on: Wheat ⚠️\n\nBiggest moves against their own volatility (WARN at 4σ):\n  Wheat +6.30% (5.3σ)\n  Corn +3.07% (3.0σ)\n  US 5Y yield −7.0 bp (1.6σ)\n  US 10Y yield −6.7 bp (1.4σ)\n  USD/JPY +0.26% (1.1σ)\n\nUS rates: 3M T-bill rate 4.243 (-0.4 bp), 5Y yield 4.778 (-7.0 bp), 10Y yield 4.937 (-6.7 bp)\n\nScheduled today:\n  8:30 AM ET Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025 (BEA)\n  10:00 AM ET Quarterly Services Survey, Third Quarter 2026 (Census)\n  11:30 AM ET 4-Week Bill auction (Treasury)\n  11:30 AM ET 8-Week Bill auction (Treasury)\n  1:00 PM ET 29-Year 11-Month Bond auction (Treasury)\n  Not covered: BLS (CPI, jobs). Check bls.gov.\n\nChanges cover different periods by market; 'live' means the session was open when fetched, not a real-time price. Free public data, not production market data. https://kechunwu.github.io/morning-brief/"
+}
