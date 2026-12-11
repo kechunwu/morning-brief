@@ -1,25 +1,9 @@
 {
   "model": "claude-haiku-5-5",
-  "bullets": [
-    {
-      "bullet": "ECB official Frank Elderson gave an interview to Milano Finanza; the headline does not give its content.",
-      "sources": [
-        1
-      ]
-    }
-  ],
-  "prompt": "You are preparing a pre-open market brief for a trading desk.\nUsing ONLY the headlines below, write 0 to 5 bullets on what matters for today's open.\nDo not add facts, numbers or context that are not in the headlines.\nEach bullet must cite the ids of the headlines it is based on.\n\nOnly use headlines that report market news: central banks, economic data, company\nresults or deals, government policy, geopolitics, or moves in markets themselves.\nIgnore personal finance, retirement advice, lifestyle and general explainers.\nIf nothing is market-relevant, respond with []. Never pad to reach a number of bullets.\n\nState only what the headlines say. Do not speculate about impact: no phrasing such as\n\"may be relevant\" or \"could affect\" unless the headline itself says it.\n\nRespond with JSON only, in this form:\n[{\"bullet\": \"...\", \"sources\": [1, 4]}]\n\nHeadlines:\n[1] (ECB) Frank Elderson: Interview with Milano Finanza - \n",
-  "raw_response": "```json\n[{\"bullet\": \"ECB official Frank Elderson gave an interview to Milano Finanza; the headline does not give its content.\", \"sources\": [1]}]\n```",
-  "error": null,
-  "run_at": "2026-12-10T11:05:36+00:00",
-  "headlines": [
-    {
-      "source": "ECB",
-      "title": "Frank Elderson: Interview with Milano Finanza",
-      "summary": "",
-      "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
-      "published": "2026-12-10T07:00:00+00:00",
-      "id": 1
-    }
-  ]
+  "bullets": [],
+  "prompt": null,
+  "raw_response": null,
+  "error": "no headlines",
+  "run_at": "2026-12-11T06:08:59+00:00",
+  "headlines": []
 }
